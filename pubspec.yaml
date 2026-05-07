@@ -1,0 +1,61 @@
+name: gift_day
+description: A production-ready gift & birthday reminder app.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter_speed_dial: ^7.0.0
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.1.2
+
+  # Local Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Settings Persistence
+  shared_preferences: ^2.2.3
+
+  # Image Picker & File Handling
+  image_picker: ^1.1.2
+  path_provider: ^2.1.3
+  path: ^1.9.0
+
+  # Local Notifications
+  flutter_local_notifications: ^17.2.2
+  timezone: ^0.9.4
+
+  # Animations (Splash Screen)
+  lottie: ^3.1.2
+
+  # Intl (Date Formatting)
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.9
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.13.1
+
+# Uygulama ikonu ayarları
+flutter_launcher_icons:
+  android: "launcher_icon"
+  image_path: "lib/assets/images/app_icon.png" # Buradaki ismin dosya listesindekiyle birebir aynı olduğundan emin ol
+  adaptive_icon_background: "#BA68C8"
+  adaptive_icon_foreground: "lib/assets/images/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+  assets:
+    - lib/assets/images/app_icon.png
